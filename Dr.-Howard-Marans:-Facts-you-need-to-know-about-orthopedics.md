@@ -40,4 +40,4 @@ Arthroscopy and joint replacement are some of the recent technological advances 
 
 [Dr. Howard Marans](https://www.quora.com/topic/Dr-Howard-Marans) and his affiliates are committed to treating all patients in a professional and timely manner. They surely are a promising team because they can provide prompt care utilizing established orthopedic treatments and innovative surgical and arthroscopic procedures.
 
-That’s it! This sum up most of the facts about orthopedics. Hoped [this article](http://www.houzz.com/ideabooks/60939809/thumbs/dr-howard-marans-facts-you-need-to-know-about-orthopedics) helped you in understanding this particular field of medicine.
+That’s it! This sum up most of the facts about orthopedics. Hoped [this article](http://www.mediafire.com/view/i2cztbrj9e8c0e3/Dr._Howard_Marans_Facts_you_need_to_know_about_orthopedics.pdf) helped you in understanding this particular field of medicine.
